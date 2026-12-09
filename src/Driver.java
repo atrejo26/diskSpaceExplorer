@@ -1,5 +1,7 @@
+import javax.swing.SwingUtilities;
+
 public class Driver {
     public static void main(String[] args) {
-        System.out.println("Hello world!!!");
+        SwingUtilities.invokeLater(() -> new MainWindow().setVisible(true));
     }
 }
